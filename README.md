@@ -1,4 +1,5 @@
-![Mahyar Abdi](./banner.jpg)
+![Mahyar Abdi]<img width="4771" height="3181" alt="banner" src="https://github.com/user-attachments/assets/d51c3b75-9350-4a94-aed9-5e7daf4ab5b4" />
+
 
 -   👋 Hi, I’m @Mahyar-Abdi
 - 👀 Biology graduate interested in **Bioinformatics, Molecular Biology, and Neuroscience**.
